@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HealthMatch es el software todo-en-uno para gestión de consultorios médicos en Perú: agenda inteligente, historias clínicas digitales, asistente IA y facturación electrónica SUNAT." />
+  <meta name="keywords" content="software médico peru, gestión consultorio médico, agenda médica digital, historia clínica digital, facturación SUNAT médico" />
+  <meta name="author" content="HealthMatch" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="HealthMatch — Gestión de Consultorios con IA para Perú" />
+  <meta property="og:description" content="La plataforma todo-en-uno para doctores y clínicas en Perú. Agenda, pacientes, IA, WhatsApp y SUNAT en un solo lugar." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HealthMatch — Software Médico para Perú" />
+  <title>HealthMatch — Software de Gestión para Consultorios Médicos en Perú</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV (Flexbox) ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-brand">
+          <div class="brand-logo">H</div>
+          <span class="brand-name">HealthMatch</span>
+        </a>
+        <nav class="nav-links" id="navLinks" aria-label="Menú principal">
+          <a href="#features" class="nav-link">Funcionalidades</a>
+          <a href="#how-it-works" class="nav-link">Cómo funciona</a>
+          <a href="#pricing" class="nav-link">Precios</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="/login" class="btn btn-ghost">Iniciar sesión</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Cambiar a modo oscuro">
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+          <a href="/signup" class="btn btn-primary">Empieza Gratis</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-inner">
+
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              Asistente IA que entiende lenguaje natural
+            </div>
+            <h1 class="hero-title">
+              Di qué necesitas.<br />
+              <span class="text-gradient">HealthMatch se encarga.</span>
+            </h1>
+            <p class="hero-subtitle">
+              Agenda inteligente, recordatorios por WhatsApp, historias CIE-10
+              y facturación SUNAT — todo junto, en una sola plataforma hecha
+              para consultorios y clínicas en Perú.
+            </p>
+            <div class="hero-actions">
+              <a href="/signup" class="btn btn-primary btn-lg">
+                Empieza Gratis
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#features" class="btn btn-outline btn-lg">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                Ver demo
+              </a>
+            </div>
+            <div class="hero-trust">
+              <span class="trust-stars" aria-label="5 estrellas">★★★★★</span>
+              <p><strong>+200 médicos</strong> en Perú ya usan HealthMatch</p>
+            </div>
+          </div>
+
+          <!-- Dashboard Mockup -->
+          <div class="hero-visual" aria-hidden="true">
+            <div class="browser-mockup">
+              <div class="browser-topbar">
+                <div class="browser-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="browser-address">app.healthmatch.pe/dashboard/citas</div>
+              </div>
+              <div class="dashboard-preview">
+                <aside class="dash-sidebar">
+                  <div class="dash-brand">
+                    <div class="dash-logo">H</div>
+                  </div>
+                  <nav class="dash-nav">
+                    <a class="dash-nav-item active" title="Agenda">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    </a>
+                    <a class="dash-nav-item" title="Pacientes">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </a>
+                    <a class="dash-nav-item" title="Historias">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                    </a>
+                    <a class="dash-nav-item" title="Reportes">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                    </a>
+                  </nav>
+                </aside>
+
+                <div class="dash-main">
+                  <div class="dash-header-bar">
+                    <span class="dash-date">Martes, 15 Abril 2025</span>
+                    <div class="dash-view-tabs">
+                      <span class="tab">Día</span>
+                      <span class="tab active">Semana</span>
+                      <span class="tab">Mes</span>
+                    </div>
+                  </div>
+                  <div class="dash-appointments">
+                    <div class="apt">
+                      <span class="apt-time">09:00</span>
+                      <div class="apt-info">
+                        <strong>Carlos Mendoza</strong>
+                        <span>Cardiología · Dr. López</span>
+                      </div>
+                      <span class="apt-badge confirmed">Confirmada</span>
+                    </div>
+                    <div class="apt">
+                      <span class="apt-time">10:30</span>
+                      <div class="apt-info">
+                        <strong>Ana García</strong>
+                        <span>Control · Dra. Torres</span>
+                      </div>
+                      <span class="apt-badge pending">Pendiente</span>
+                    </div>
+                    <div class="apt active-apt">
+                      <span class="apt-time">11:00</span>
+                      <div class="apt-info">
+                        <strong>Luis Ramos</strong>
+                        <span>Primera vez · Dr. López</span>
+                      </div>
+                      <span class="apt-badge in-progress">En consulta</span>
+                    </div>
+                    <div class="apt">
+                      <span class="apt-time">12:00</span>
+                      <div class="apt-info">
+                        <strong>Rosa Pérez</strong>
+                        <span>Post-operatorio · Dra. Torres</span>
+                      </div>
+                      <span class="apt-badge confirmed">Confirmada</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="dash-ai-panel">
+                  <div class="ai-header">
+                    <div class="ai-icon-wrap">✦</div>
+                    <span>Asistente IA</span>
+                  </div>
+                  <div class="ai-messages">
+                    <div class="ai-msg user-msg">Agenda a Juan mañana a las 10am</div>
+                    <div class="ai-msg bot-msg">✓ Cita creada para <strong>Juan Torres</strong> el mié. 16 a las 10:00 AM con el Dr. López</div>
+                  </div>
+                  <div class="ai-input-mock">Escribe un mensaje...</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-card card-patients">
+              <span class="fc-icon">👥</span>
+              <div>
+                <strong>1,248</strong>
+                <span>Pacientes activos</span>
+              </div>
+            </div>
+            <div class="floating-card card-ai">
+              <span class="fc-icon fc-spark">✦</span>
+              <div>
+                <strong>IA Activa</strong>
+                <span>24 consultas hoy</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOCIAL PROOF ===== -->
+    <section class="social-proof" aria-label="Estadísticas">
+      <div class="container">
+        <p class="proof-label">Confiado por profesionales de salud en todo Perú</p>
+        <div class="proof-stats">
+          <div class="stat"><strong>+200</strong><span>Médicos activos</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong>+15,000</strong><span>Citas gestionadas</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong>+50</strong><span>Clínicas en Perú</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong>98%</strong><span>Satisfacción</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES (CSS Grid) ===== -->
+    <section class="features" id="features">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">Funcionalidades</span>
+          <h2>Todo lo que necesitas. Nada de lo que no.</h2>
+          <p>Cada función fue pensada para el flujo real de un consultorio peruano — sin pantallas de más ni configuraciones infinitas.</p>
+        </header>
+        <div class="features-grid">
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Agenda Visual Inteligente</h3>
+            <p>Calendario drag &amp; drop con vistas día, semana y mes. Crea, mueve y cancela citas en segundos.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Gestión de Pacientes</h3>
+            <p>Registro completo con DNI/CE, historial clínico, contacto de emergencia y documentos adjuntos.</p>
+          </article>
+
+          <article class="feature-card feature-card-highlight">
+            <div class="feature-badge-new">Nuevo</div>
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 8v4l3 3"/><path d="M18 2v6h6"/></svg>
+            </div>
+            <h3>Asistente IA</h3>
+            <p>Dictale en lenguaje natural: <em>"Agenda a Juan mañana a las 10"</em> y el sistema actúa de inmediato.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Recordatorios WhatsApp</h3>
+            <p>Mensajes automáticos de confirmación y recordatorio. Reduce el ausentismo hasta un 40%.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Historias Clínicas Digitales</h3>
+            <p>Consultas, diagnósticos CIE-10, recetas digitales y evoluciones. Todo en un expediente digital.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>Facturación Electrónica SUNAT</h3>
+            <p>Boletas y facturas electrónicas integradas. Acepta Yape, Plin y transferencias. 100% normativa peruana.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">Proceso</span>
+          <h2>Listo en menos de una tarde</h2>
+          <p>Sin instalaciones, sin migraciones complicadas. Crea tu cuenta, sube tus pacientes y empieza a ganar tiempo desde el primer día.</p>
+        </header>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">01</div>
+            <h3>Crea tu cuenta gratis</h3>
+            <p>Regístrate en 2 minutos con tu email o Google. Sin tarjeta de crédito requerida.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg width="40" height="16" viewBox="0 0 40 16" fill="none"><path d="M0 8h36M30 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="step">
+            <div class="step-number">02</div>
+            <h3>Importa tus pacientes</h3>
+            <p>Sube tu lista en Excel/CSV o agrega pacientes uno a uno. Tus datos, siempre seguros.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg width="40" height="16" viewBox="0 0 40 16" fill="none"><path d="M0 8h36M30 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="step">
+            <div class="step-number">03</div>
+            <h3>La IA trabaja por ti</h3>
+            <p>Delega recordatorios, confirmaciones y agendamiento. Tú solo consulta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING (CSS Grid) ===== -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">Precios</span>
+          <h2>Precios que tienen sentido en Perú</h2>
+          <p>En soles, sin letra pequeña y sin contratos de permanencia. Pagas lo que usas.</p>
+        </header>
+        <div class="pricing-grid">
+
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Básico</h3>
+              <div class="pricing-price">
+                <span class="currency">S/.</span>
+                <span class="amount">89</span>
+                <span class="period">/mes</span>
+              </div>
+              <p>Para doctores independientes que recién digitalizan su consultorio.</p>
+            </div>
+            <ul class="pricing-features">
+              <li><span class="check">✓</span> 1 médico</li>
+              <li><span class="check">✓</span> Hasta 150 pacientes</li>
+              <li><span class="check">✓</span> Agenda visual</li>
+              <li><span class="check">✓</span> Gestión de pacientes</li>
+              <li><span class="check muted">✗</span> Asistente IA</li>
+              <li><span class="check muted">✗</span> Recordatorios WhatsApp</li>
+              <li><span class="check muted">✗</span> Facturación SUNAT</li>
+            </ul>
+            <a href="/signup" class="btn btn-outline btn-full">Empezar</a>
+          </div>
+
+          <div class="pricing-card pricing-card-featured">
+            <div class="pricing-popular-badge">Más popular</div>
+            <div class="pricing-header">
+              <h3>Profesional</h3>
+              <div class="pricing-price">
+                <span class="currency">S/.</span>
+                <span class="amount">189</span>
+                <span class="period">/mes</span>
+              </div>
+              <p>Para doctores que quieren automatizar y escalar sin contratar más personal.</p>
+            </div>
+            <ul class="pricing-features">
+              <li><span class="check">✓</span> 1 médico</li>
+              <li><span class="check">✓</span> Pacientes ilimitados</li>
+              <li><span class="check">✓</span> Agenda visual</li>
+              <li><span class="check">✓</span> Gestión de pacientes</li>
+              <li><span class="check">✓</span> Asistente IA</li>
+              <li><span class="check">✓</span> Recordatorios WhatsApp</li>
+              <li><span class="check muted">✗</span> Facturación SUNAT</li>
+            </ul>
+            <a href="/signup" class="btn btn-primary btn-full">Empezar Gratis</a>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Clínica</h3>
+              <div class="pricing-price">
+                <span class="currency">S/.</span>
+                <span class="amount">389</span>
+                <span class="period">/mes</span>
+              </div>
+              <p>Para clínicas pequeñas y medianas con múltiples especialistas.</p>
+            </div>
+            <ul class="pricing-features">
+              <li><span class="check">✓</span> Hasta 5 médicos</li>
+              <li><span class="check">✓</span> Pacientes ilimitados</li>
+              <li><span class="check">✓</span> Agenda visual</li>
+              <li><span class="check">✓</span> Gestión de pacientes</li>
+              <li><span class="check">✓</span> Asistente IA</li>
+              <li><span class="check">✓</span> Recordatorios WhatsApp</li>
+              <li><span class="check">✓</span> Facturación SUNAT</li>
+            </ul>
+            <a href="/signup" class="btn btn-outline btn-full">Empezar</a>
+          </div>
+
+        </div>
+        <p class="pricing-note">¿Necesitas más de 5 médicos? <a href="#contacto">Contáctanos</a> para un plan personalizado.</p>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS (CSS Grid) ===== -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">Testimonios</span>
+          <h2>Lo que dicen nuestros médicos</h2>
+        </header>
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>"Antes perdía más de 1 hora al día en llamadas de confirmación. Ahora HealthMatch lo hace solo por WhatsApp. Mis pacientes llegan más puntuales."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">CM</div>
+              <div class="author-info">
+                <strong>Dr. Carlos Mendoza</strong>
+                <span>Cardiólogo — Lima</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-featured">
+            <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>"El asistente IA es increíble. Le digo 'cancela la cita de las 3 y reagéndala para el viernes' y listo. Mis pacientes no pueden creer lo rápido que respondo."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">MT</div>
+              <div class="author-info">
+                <strong>Dra. María Torres</strong>
+                <span>Pediatra — Arequipa</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>"Migramos 3 consultorios a HealthMatch en un fin de semana. El soporte fue excelente. En 2 semanas ya recuperamos el costo en eficiencia operativa."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">SR</div>
+              <div class="author-info">
+                <strong>Clínica San Rafael</strong>
+                <span>Huancayo — Junín</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ (details/summary) ===== -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">FAQ</span>
+          <h2>Preguntas frecuentes</h2>
+        </header>
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary class="faq-question">¿Necesito instalar algún programa? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <p class="faq-answer">No. HealthMatch es 100% web. Funciona desde cualquier navegador moderno en tu computadora, tablet o celular. Sin instalaciones ni actualizaciones manuales.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">¿Funciona bien en celular? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <p class="faq-answer">Sí. El diseño es completamente responsivo y está optimizado para pantallas móviles. Muchos médicos lo usan desde su celular entre consultas.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">¿Puedo importar mis pacientes actuales? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <p class="faq-answer">Sí. Puedes subir tu lista desde Excel o CSV. Te ayudamos en el proceso de migración sin costo adicional.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">¿Cómo funciona la facturación electrónica SUNAT? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <p class="faq-answer">HealthMatch se integra con un OSE certificado por SUNAT. Emites boletas y facturas electrónicas directamente desde la plataforma, sin necesidad de sistemas externos.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">¿Hay contrato mínimo de permanencia? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <p class="faq-answer">No. El cobro es mensual y puedes cancelar cuando quieras. Creemos en retener clientes con valor, no con contratos.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">¿Mis datos están seguros? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <p class="faq-answer">Absolutamente. Usamos cifrado SSL, backups automáticos diarios y cumplimos con la Ley de Protección de Datos Personales del Perú (Ley 29733). Tus datos son tuyos.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA FINAL ===== -->
+    <section class="cta-final">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Pruébalo hoy.<br>Sin tarjeta, sin excusas.</h2>
+          <p>14 días gratis. Si no te convence, cancelar toma 30 segundos.</p>
+          <div class="cta-actions">
+            <a href="/signup" class="btn btn-white btn-lg">
+              Crear cuenta gratis
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contacto" class="btn btn-outline-white btn-lg">Hablar con ventas</a>
+          </div>
+          <p class="cta-note">¿Tienes dudas? Escríbenos por WhatsApp al <a href="tel:+51999999999">+51 999 999 999</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER (CSS Grid) ===== -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <div class="brand-logo">H</div>
+            <span class="brand-name">HealthMatch</span>
+          </div>
+          <p>Software de gestión para consultorios médicos y clínicas en el Perú.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Producto</h4>
+          <ul>
+            <li><a href="#features">Funcionalidades</a></li>
+            <li><a href="#pricing">Precios</a></li>
+            <li><a href="#how-it-works">Cómo funciona</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#">Sobre nosotros</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Trabaja con nosotros</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Términos de uso</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">Ley 29733</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 HealthMatch. Todos los derechos reservados. Hecho en Perú 🇵🇪</p>
+        <p>RUC: 20XXXXXXXXX</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Dark mode
+    const html = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+
+    const applyTheme = (dark) => {
+      html.classList.toggle('dark', dark);
+      themeToggle.setAttribute('aria-label', dark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+    };
+
+    const saved = localStorage.getItem('hm-theme');
+    applyTheme(saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches));
+
+    themeToggle.addEventListener('click', () => {
+      const isDark = !html.classList.contains('dark');
+      applyTheme(isDark);
+      localStorage.setItem('hm-theme', isDark ? 'dark' : 'light');
+    });
+
+    // Mobile nav toggle
+    const toggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('nav-open');
+      toggle.classList.toggle('active', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href === '#') return;
+        const target = document.querySelector(href);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          navLinks.classList.remove('nav-open');
+          toggle.classList.remove('active');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
